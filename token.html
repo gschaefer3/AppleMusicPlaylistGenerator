@@ -1,0 +1,11 @@
+<script src="https://js-cdn.music.apple.com/musickit/v3/musickit.js"></script>
+<button onclick="go()">Get token</button><pre id="out"></pre>
+<script>
+async function go() {
+  const mk = await MusicKit.configure({
+    developerToken: prompt("Paste developer token"),
+    app: { name: "playlist-gen", build: "1" },
+  });
+  out.textContent = await mk.authorize();  // returns the Music User Token
+}
+</script>

@@ -1,0 +1,11 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.p8
+
+# generated or scraped
+results/
+archive.csv
+__pycache__/
+.DS_Store
